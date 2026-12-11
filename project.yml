@@ -37,7 +37,10 @@ targets:
     info:
       path: App/Info.plist
       properties:
+        # Both, with the space: some sideloading tools show CFBundleName, which would
+        # otherwise be the product name, AstikaKastorias
         CFBundleDisplayName: Αστικά Καστοριάς
+        CFBundleName: Αστικά Καστοριάς
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         CFBundleDevelopmentRegion: el
